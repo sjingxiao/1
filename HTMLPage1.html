@@ -1,0 +1,142 @@
+﻿<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SLOWMARK - 情绪日记与AI社交</title>
+    <!-- 这里将引入CSS样式 -->
+    <link rel="stylesheet" href="StyleSheet1.css" />
+    <style>
+        /* 输入框聚焦波纹效果 */
+        textarea:focus {
+            animation: ripple 0.6s ease-out;
+        }
+
+        @keyframes ripple {
+            0% {
+                box-shadow: 0 0 0 0 rgba(79, 172, 254, 0.3);
+            }
+
+            70% {
+                box-shadow: 0 0 0 10px rgba(79, 172, 254, 0);
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- 顶部导航：情绪分类箱 -->
+    <header class="app-header">
+        <h1>SLOWMARK</h1>
+        <nav class="category-nav">
+            <button class="category-btn active">全部心情</button>
+            <button class="category-btn">😊 快乐</button>
+            <button class="category-btn">😔 低落</button>
+            <button class="category-btn">😐 平静</button>
+            <button class="category-btn">⚡ 能量</button>
+        </nav>
+    </header>
+
+    <!-- 主要内容区域 -->
+    <main class="app-main">
+
+        <!-- 左侧：心情记录卡片 -->
+        <section class="post-section">
+            <div class="card">
+                <h3>记录此刻心情</h3>
+
+                <!-- 心情图标选择 -->
+                <div class="mood-selector">
+                    <label>选择心情：</label>
+                    <span class="mood-icon active">😊</span>
+                    <span class="mood-icon">😔</span>
+                    <span class="mood-icon">😐</span>
+                    <span class="mood-icon">😡</span>
+                    <span class="mood-icon">😰</span>
+                </div>
+
+                <!-- 地点选择 -->
+                <div class="location-selector">
+                    <label>地点：</label>
+                    <select>
+                        <option>🏠 在家</option>
+                        <option>☕ 咖啡馆</option>
+                        <option>📚 图书馆</option>
+                        <option>🏢 公司</option>
+                        <option>🏋️ 健身房</option>
+                    </select>
+                </div>
+
+                <!-- 情绪标签 -->
+                <div class="tag-selector">
+                    <label>情绪标签：</label>
+                    <span class="tag">#工作</span>
+                    <span class="tag">#学习</span>
+                    <span class="tag">#美食</span>
+                    <span class="tag">#恋爱</span>
+                    <span class="tag">#独处</span>
+                </div>
+
+                <!-- 日记内容输入 -->
+                <textarea placeholder="此刻的你在想什么？..."></textarea>
+
+                <!-- AI 智能体选择 -->
+                <div class="ai-agent-selector">
+                    <label>陪伴者：</label>
+                    <select>
+                        <option>官方-知心姐姐</option>
+                        <option>官方-理性导师</option>
+                        <option>自定义-AI小明</option>
+                    </select>
+                </div>
+
+                <button class="btn-primary">发布日记</button>
+            </div>
+        </section>
+
+        <!-- 右侧：日记流（类似朋友圈） -->
+        <section class="feed-section">
+
+            <!-- 单条日记卡片示例 -->
+            <div class="card feed-card">
+                <!-- 用户信息 -->
+                <div class="user-meta">
+                    <span class="user-name">用户12345</span>
+                    <span class="mood-tag">快乐 😊</span>
+                    <span class="location-tag">📍 咖啡馆</span>
+                </div>
+
+                <!-- 日记内容 -->
+                <div class="feed-content">
+                    <p>这是一个普通的网页展示。</p>
+                </div>
+
+                <!-- 关联标签 -->
+                <div class="feed-tags">
+                    #学习  #坚持
+                </div>
+
+                <!-- AI 回复区域 -->
+                <div class="ai-response">
+                    <h4>🤖 AI 知心姐姐的反馈：</h4>
+                    <p>这是一个普通的示例，并没有真的接api，因为我没钱。</p>
+                </div>
+
+                <!-- 时间戳 -->
+                <div class="timestamp">
+                    2023-10-27 14:30
+                </div>
+            </div>
+
+            <!-- 这里可以继续添加更多日记卡片... -->
+
+        </section>
+
+    </main>
+
+    <!-- 这里将引入JavaScript逻辑 -->
+    <script src="script1.js"></script>
+</body>
+</html>
+<!DOCTYPE html>
+</html>
